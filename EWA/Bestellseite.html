@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h1>Bestellung</h1>
+    </header>
+
+    <main>
+        <section>
+            <header>
+                <h2>Speisekarte</h2>
+            </header>
+
+        
+            <div>
+                <div>
+                    <img src="images/salami.png" alt="Salami" title="Pizza-Salami">
+                    <p>
+                        <span>Pizza Salami</span>
+                        <br>
+                        - 8.57€ -
+                    </p>
+                </div>
+
+                <div>
+                    <img src="images/pilze.png" alt="Vagetaria" title="Pizza-Vagetaria">
+                    <p>
+                        <span>Pizza Vagetaria</span>
+                        <br>
+                        - 8.57€ -
+                    </p>
+                </div>
+
+                <div>
+                    <img src="images/schinken.png" alt="schinken" title="Pizza-Schinken">
+                    <p>
+                        <span>Pizza Schinken</span>
+                        <br>
+                        - 8.57€ -
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <header>
+                <h2>Warenkorb</h2>
+            </header>
+            <form method="POST" action="https://echo.hofmann-thomas.de">
+                <div>
+                    <input type="text" placeholder="Adresse eingeben" name="Adresse" required>
+                </div>
+
+                <div>
+                    <select name="warenkorb" multiple size="4" required>
+                        <option value="Salami">Salami</option>
+                        <option value="Vagetaria">Vagetaria</option>
+                        <option value="schinken">schinken</option>
+                    </select>
+                </div>
+                
+                <p>
+                    <span>
+                        Gesamtpreis:
+                    </span>
+                    <span>
+                        10 Euro
+                    </span>
+                </p>
+                
+                <div>
+                    <button type="reset">Alles loeschen</button>
+                    <button type="submit">Bestellen</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+</body>
+</html>
